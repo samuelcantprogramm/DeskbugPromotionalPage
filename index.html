@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DeskBug</title>
+    <meta
+    name="description"
+    content="DeskBug is a desktop-based bug tracking and issue management system built to help development teams organize, monitor, and resolve software issues faster."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+    rel="stylesheet"
+  >
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <a href="developers.html"></a>
+</head>
+<body>
+    <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="DeskBug home">
+        <span class="brand-mark">
+            <img src="image/deskbug-logo.png" alt="wew">
+        </span>
+        <span class="brand-text">
+          <strong>DeskBug</strong>
+        </span>
+      </a>
+
+      <div class="menu-disclosure">
+        <input class="nav-toggle-checkbox" type="checkbox" id="primary-menu-toggle">
+        <label class="nav-toggle" for="primary-menu-toggle" aria-label="Toggle navigation menu">
+          <span class="sr-only">Toggle navigation</span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </label>
+
+        <div class="header-menu" id="primary-menu">
+          <nav class="site-nav" aria-label="Primary">
+            <a href="#about">About</a>
+            <a href="#features">Features</a>
+            <a href="#demo">Demo</a>
+            <a href="#testimonials">Testimonials</a>
+            <a href="developers.html">Developers</a>
+          </nav>
+          <a href="#download" class="button button-primary get-app">
+  Download
+</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <div class="circle-overlay">
+  <span class="circle c1"></span>
+  <span class="circle c2"></span>
+  <span class="circle c3"></span>
+  <span class="circle c4"></span>
+</div>
+
+  <section class="hero-section">
+  <div class="hero-content">
+
+    <div class="hero-title">
+      <img src="image/logo-nobg.png" alt="DeskBug Logo" class="hero-logo">
+      <h1 class="typewriter">DESKBUG</h1>
+    </div>
+
+    <p class="tagline">Track Bugs, Fix Faster</p>
+
+    <p class="description">
+      DeskBug gives your team one clean place to capture software
+issues, assign ownership, monitor progress, and stay focused on
+shipping instead of searching.
+    </p>
+
+    <div class="hero-actions">
+      <a class="button button-primary" href="#about">Get Started</a>
+      <a class="button button-secondary" href="#download">Download for Windows</a>
+    </div>
+
+  </div>
+</section>
+<section class="preview-section">
+  <div class="preview-wrapper">
+    <img src="image/hero-section.png" alt="DeskBug Dashboard">
+  </div>
+</section>
+
+  <section class="about-section" id="about">
+    <div class="section-title">
+          <p class="eyebrow">About DeskBug</p>
+          <h2>A cleaner way to manage software issues before they slow teams down.</h2>
+        </div>
+        <div class="about-grid">
+
+  <!-- CARD 1 -->
+  <article class="about-card">
+    <div class="card-header">
+      <h3>The problem</h3>
+      <span class="card-badge">BEFORE DESKBUG</span>
+    </div>
+
+    <div class="card-image">
+      <img src="about/before-deskbug.png" alt="">
+    </div>
+
+    <p>
+  Bugs get buried in conversations, ownership becomes unclear. Progress is hard to track. Instead of fixing Issues, developers spend time searching, and catching up
+    </p>
+  </article>
+
+  <!-- CARD 2 (CENTER / EMPHASIS) -->
+  <article class="about-card about-card-emphasis">
+    <div class="card-header">
+      <h3>The DeskBug solution</h3>
+      <span class="card-badge">WITH DESKBUG</span>
+    </div>
+
+    <div class="card-image">
+      <img src="about/with-deskbug.png" alt="">
+    </div>
+
+    <p>
+      DeskBug centralizes issue reporting, tracking,
+monitoring, and searching into one desktop
+environment. Teams can review project status
+quickly, update issues accurately, and move from
+bug discovery to resolution with less friction.
+    </p>
+  </article>
+
+  <!-- CARD 3 -->
+  <article class="about-card">
+    <div class="card-header">
+      <h3>Why it matters</h3>
+      <span class="card-badge">THE IMPACT</span>
+    </div>
+
+    <div class="card-image">
+      <img src="about/the-impact.png" alt="">
+    </div>
+
+    <p>
+      A structured issue workflow improves visibility,
+reduces duplicate work, and helps development
+teams stay focused on shipping stable software
+with confidence.
+    </p>
+  </article>
+
+</div>
+      </section>
+
+      <section class="features-section" id="features">
+        <div class="section-title">
+          <p class="eyebrow">Core Features</p>
+          <h2>Everything DeskBug needs to support an efficient development workflow.</h2>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <span class="feature-index">
+              <img src="icons/user-authentication.png" alt="">
+            </span>
+            <h3>User Authentication</h3>
+            <p>
+              Secure login and signup flows help protect the system while making sure users access the tools and information they need.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-index">
+              <img src="icons/issuemanagement-and-tracking.png" alt="">
+            </span>
+            <h3>Issue Management and Tracking</h3>
+            <p>
+              Create, edit, prioritize, and monitor issues in a structured workspace so defects are easier to understand and resolve.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-index">
+              <img src="icons/dashboard-and-progress.png" alt="">
+            </span>
+            <h3>Dashboard and Progress Monitoring</h3>
+            <p>
+              View issue counts, recent activity, and progress summaries from a dashboard built to support faster project oversight.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-index">
+              <img src="icons/search-and-filter.png" alt="">
+            </span>
+            <h3>Search and Filter Tools</h3>
+            <p>
+              Locate reports quickly using search, status filters, and priority sorting so teams can focus on the right work at the right time.
+            </p>
+          </article>
+        </div>
+
+        <div class="workflow-strip">
+          <article>
+            
+            <strong>Log</strong>
+            <span>Capture bugs and issue details clearly.</span>
+          </article>
+          <article>
+            <strong>Track</strong>
+            <span>Monitor status, ownership, and urgency.</span>
+          </article>
+          <article>
+            <strong>Resolve</strong>
+            <span>Review progress until fixes are completed.</span>
+          </article>
+          <article>
+            <strong>Search</strong>
+            <span>Find related issues and past work in seconds.</span>
+          </article>
+        </div>
+      </section>
+
+<section class="demo-section" id="demo">
+  <div class="section-title">
+          <p class="eyebrow">Demo</p>
+          <h2>A Complete Guide on How Deskbug Works for Your Daily Tasks.</h2>
+        </div>
+      <div class="demo-slider">
+
+            <!-- RADIO CONTROLS -->
+            <input type="radio" name="demo" id="d1" checked>
+            <input type="radio" name="demo" id="d2">
+            <input type="radio" name="demo" id="d3">
+            <input type="radio" name="demo" id="d4">
+            <input type="radio" name="demo" id="d5">
+            <input type="radio" name="demo" id="d6">
+      
+          <!-- TRACK -->
+        <div class="demo-track">
+
+          <div class="demo-slide">
+            <img src="demo/branding-screen.png">
+          <div class="demo-text">
+              <h3>Branding Screen</h3>
+                <p> When you open DeskBug, you’re greeted with the app’s branding, giving you a quick introduction before getting started.</p>
+          </div>
+        </div>
+
+        <div class="demo-slide">
+            <img src="demo/login-page.png">
+          <div class="demo-text">
+              <h3>Login Page</h3>
+                <p>Log in using your username and password to access your account. Don’t have one yet? You can quickly sign up.</p>
+          </div>
+        </div>
+
+        <div class="demo-slide">
+            <img src="demo/Signup-page.png">
+          <div class="demo-text">
+            <h3>Sign up Page</h3>
+              <p>Create your account in seconds by entering your details, then log in to start managing issues.<p>
+          </div>
+        </div>
+
+        <div class="demo-slide">
+          <img src="demo/issue-management.png">
+          <div class="demo-text">
+            <h3>Issues Management</h3>
+            <p>View, track, and update issues easily. You can change statuses, set priorities, and manage details all in one place.</p>
+          </div>
+         </div>
+
+        <div class="demo-slide">
+            <img src="demo/dashboard-overview.png">
+          <div class="demo-text">
+            <h3>Dashboard Overview</h3>
+              <p>Get a quick overview of your system with real-time stats on issues, including what’s pending, in progress, and resolved.</p>
+          </div>
+        </div>
+
+        <div class="demo-slide">
+          <img src="demo/recently-deleted.png">
+          <div class="demo-text">
+            <h3>Deleted Issues</h3>
+              <p>Accidentally deleted something? No worries—you can review and restore deleted issues anytime.</p>
+          </div>
+        </div>
+
+      </div>
+
+  <!-- DOTS -->
+  <div class="demo-dots">
+    <label for="d1"></label>
+    <label for="d2"></label>
+    <label for="d3"></label>
+    <label for="d4"></label>
+    <label for="d5"></label>
+    <label for="d6"></label>
+  </div>
+
+  </div>
+</section>
+<section class="testimonials" id="testimonials">
+<div class="section-title">
+          <p class="eyebrow">Testimonials</p>
+          <h2>What developers notice after using Deskbug.</h2>
+        </div>
+  <div class="cardos">
+
+    <div class="cardo">
+      <div class="quote">“</div>
+      <div class="avatar">
+        <img src="testimonials/gavin.png" alt="">
+      </div>
+      <p class="text">
+        DeskBug helped our team stop tracking bugs through random chat messages.
+        Everything finally felt organized and easier to follow.
+      </p>
+      <div class="stars">★★★★★</div>
+      <h3>Gangat, Gavin M.</h3>
+      <span>UI/UX Designer</span>
+    </div>
+
+    <div class="cardo">
+      <div class="quote">“</div>
+      <div class="avatar">
+        <img src="testimonials/karl.png" alt="">
+      </div>
+      <p class="text">
+        With its clean workflow, we were able to track issues, check progress, and resolve bugs faster—all without relying on heavy tools like Jira.
+      </p>
+      <div class="stars">★★★★☆</div>
+      <h3>Garcia, Karl H.</h3>
+      <span>Game Developer</span>
+    </div>
+
+    <div class="cardo">
+      <div class="quote">“</div>
+      <div class="avatar">
+        <img src="testimonials/adrian.png" alt="">
+      </div>
+      <p class="text">
+        DeskBug gives our team full visibility on what’s happening at every stage, allowing us to stay aligned and make faster decisions.
+      </p>
+      <div class="stars">★★★★☆</div>
+      <h3>Carreon, Adrian M.</h3>
+      <span>Web Developer</span>
+    </div>
+
+  </div>
+</section>
+<section class="download-section" id="download">
+        <div class="download-copy">
+          <p class="eyebrow">Download DeskBug</p>
+          <h2>Install the desktop application and start organizing software issues more efficiently.</h2>
+          <p>
+            The button below currently points to a local installer note so you can replace it with your real
+            DeskBug setup file, executable, or packaged JAR when it is ready for distribution.
+          </p>
+
+          <div class="download-actions">
+            <a class="button button-primary" href="downloads/DeskBug-Installer-README.txt" download>
+              Download Installer
+            </a>
+            <a class="button button-secondary" href="#top">Back to Top</a>
+          </div>
+        </div>
+
+        <div class="download-card">
+
+<div class="download-image">
+  <img src="image/download-picture.png" alt="DeskBug Preview">
+</div>
+
+</div>
+      </section>
+</main>
+<footer class="site-footer">
+<div class="footer-section">
+<div class="footer-title">DeskBug</div>
+<p>Built to showcase a desktop-based bug tracking and issue management system.</p>
+</div>
+
+<div class="footer-section">
+<div class="footer-title">Contact Us</div>
+<p>deskbug@example.com</p>
+<p>+63 000 000 0000</p>
+<p>088 DeskBug Corp. - Dagupan</p>
+</div>
+<div class="footer-section">
+  <div class="footer-title">Navigation</div>
+  <nav class="footer-nav">
+    <a href="#top">Home</a>
+    <a href="#about">About</a>
+    <a href="#features">Features</a>
+    <a href="developers.html">Developers</a>
+    <a href="#demo">Demo</a>
+    <a href="#testimonials">Testimonials</a>
+    <a href="#download">Download</a>
+  </nav>
+  </div>
+  <div class="footer-section">
+<div class="footer-title">Follow Us</div>
+<div class="social">
+<a href="https://www.instagram.com/"><i class="fa-brands fa-instagram"></i></a>
+<a href="https://github.com/"><i class="fa-brands fa-github"></i></a>
+<a href="https://www.linkedin.com/"><i class="fa-brands fa-linkedin-in"></i></a>
+</div>
+</div>
+</div>
+</footer>
+</body>
+</html>
