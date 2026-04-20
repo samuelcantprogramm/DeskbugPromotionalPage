@@ -847,7 +847,8 @@ transform:scale(1.1);
   }
 
   .site-header {
-    position: static;
+    position: sticky;
+    top: 0;
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
@@ -858,6 +859,8 @@ transform:scale(1.1);
     margin-right: calc(50% - 50vw);
     width: auto;
     padding: 14px clamp(16px, 4vw, 20px);
+    z-index: 30;
+    isolation: isolate;
   }
 
   .menu-disclosure {
@@ -866,6 +869,7 @@ transform:scale(1.1);
     margin-left: auto;
     position: relative;
     flex: 0 0 auto;
+    z-index: 31;
   }
 
   .nav-toggle {
@@ -888,6 +892,7 @@ transform:scale(1.1);
     pointer-events: none;
     padding-top: 0;
     transition: max-height 0.3s ease, opacity 0.25s ease, padding-top 0.25s ease;
+    z-index: 32;
   }
 
   .nav-toggle-checkbox:checked ~ .header-menu {
