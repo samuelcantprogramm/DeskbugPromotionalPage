@@ -263,7 +263,7 @@ with confidence.
             <img src="demo/Signup-page.png">
           <div class="demo-text">
             <h3>Sign up Page</h3>
-              <p>Create your account in seconds by entering your details, then log in to start managing issues.<p>
+              <p>Create your account in seconds by entering your details, then log in to start managing issues.</p>
           </div>
         </div>
 
@@ -293,14 +293,24 @@ with confidence.
 
       </div>
 
-  <!-- DOTS -->
-  <div class="demo-dots">
-    <label for="d1"></label>
-    <label for="d2"></label>
-    <label for="d3"></label>
-    <label for="d4"></label>
-    <label for="d5"></label>
-    <label for="d6"></label>
+  <div class="demo-controls">
+    <button class="demo-arrow demo-arrow-prev" type="button" aria-label="Previous demo slide">
+      <span aria-hidden="true">&#10094;</span>
+    </button>
+
+    <!-- DOTS -->
+    <div class="demo-dots">
+      <label for="d1"></label>
+      <label for="d2"></label>
+      <label for="d3"></label>
+      <label for="d4"></label>
+      <label for="d5"></label>
+      <label for="d6"></label>
+    </div>
+
+    <button class="demo-arrow demo-arrow-next" type="button" aria-label="Next demo slide">
+      <span aria-hidden="true">&#10095;</span>
+    </button>
   </div>
 
   </div>
@@ -345,7 +355,7 @@ with confidence.
         <img src="testimonials/adrian.png" alt="">
       </div>
       <p class="text">
-        DeskBug gives me full visibility on what’s happening at every stage, allowing us to stay aligned and make faster decisions.
+        DeskBug gives me full visibility on what’s happening at every stage, allowing me to stay aligned and make faster decisions.
       </p>
       <div class="stars">★★★★☆</div>
       <h3>Carreon, Adrian M.</h3>
@@ -414,5 +424,36 @@ with confidence.
 </div>
 </div>
 </footer>
+<script>
+  (() => {
+    const demoSlider = document.querySelector('.demo-slider');
+
+    if (!demoSlider) {
+      return;
+    }
+
+    const demoRadios = Array.from(demoSlider.querySelectorAll('input[name="demo"]'));
+    const previousButton = demoSlider.querySelector('.demo-arrow-prev');
+    const nextButton = demoSlider.querySelector('.demo-arrow-next');
+
+    if (!demoRadios.length || !previousButton || !nextButton) {
+      return;
+    }
+
+    const moveSlide = (direction) => {
+      const currentIndex = demoRadios.findIndex((radio) => radio.checked);
+
+      if (currentIndex === -1) {
+        return;
+      }
+
+      const nextIndex = (currentIndex + direction + demoRadios.length) % demoRadios.length;
+      demoRadios[nextIndex].checked = true;
+    };
+
+    previousButton.addEventListener('click', () => moveSlide(-1));
+    nextButton.addEventListener('click', () => moveSlide(1));
+  })();
+</script>
 </body>
 </html>
